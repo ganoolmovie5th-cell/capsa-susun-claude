@@ -82,3 +82,5 @@ MIT
 npm run typecheck
 npm test
 ```
+
+Tes: poker, validasi susunan, skor, deck (`src/core/core.test.ts`).
